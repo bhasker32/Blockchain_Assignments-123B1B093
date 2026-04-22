@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supply Chain Tracker Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Import ethers.js directly via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.6.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Supply Chain Tracker Portal</h1>
+        
+        <div class="wallet-section">
+            <button id="connectWalletBtn">Connect Wallet</button>
+            <p id="walletAddress" class="hidden">Wallet connected: <span id="addressText"></span></p>
+            <p id="networkStatus" class="status-message"></p>
+        </div>
+
+        <div class="form-section">
+            <div class="input-group">
+                <label for="productName">Product Name</label>
+                <input type="text" id="productName" placeholder="Enter Product Name">
+            </div>
+            
+            <div class="input-group">
+                <label for="productLocation">Current Location</label>
+                <input type="text" id="productLocation" placeholder="Enter Current Location">
+            </div>
+
+            <div class="input-group">
+                <label for="ipfsCid">IPFS CID (Document Hash)</label>
+                <input type="text" id="ipfsCid" placeholder="Enter IPFS Content ID">
+            </div>
+
+            <button id="submitDataBtn" disabled>Update Product on Blockchain</button>
+        </div>
+
+        <div class="status-section">
+            <p id="transactionStatus" class="status-message"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
