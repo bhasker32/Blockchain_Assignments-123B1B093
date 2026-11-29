@@ -22,3 +22,36 @@ This repository contains the laboratory assignments for the Blockchain Technolog
 ## How to use this repository
 
 Each assignment folder contains a `README.md` file detailing the specific objectives, tools used, steps performed, and expected outcomes for that assignment. Navigate to individual folders to review the code and documentation.
+
+## Repository guide
+
+Semester VI blockchain lab assignments building a Solidity supply-chain tracking application with deployment, web UI and IPFS exercises.
+
+### Get the source
+
+```sh
+git clone https://github.com/bhasker32/blockchain-supply-chain-lab.git
+cd blockchain-supply-chain-lab
+```
+
+### Contents
+
+- [assignment-1](assignment-1) directory
+- [assignment-2](assignment-2) directory
+- [assignment-3](assignment-3) directory
+- [assignment-4](assignment-4) directory
+- [assignment-5](assignment-5) directory
+
+### Setup and use
+
+Serve the repository locally with Python 3, then open the chosen page in a browser.
+
+```sh
+python -m http.server 8080 --bind 127.0.0.1
+```
+
+Pages include [assignment-3/index.html](http://127.0.0.1:8080/assignment-3/index.html).
+
+### Documentation scope
+
+This guide reflects the files and package scripts inspected on 29 November 2026. Application commands were not executed during this documentation update. Existing verification reports describe their own tested environments.
